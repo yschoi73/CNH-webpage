@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SafeGuard Pro - 대한민국 No.1 프리미엄 산업안전용품 쇼핑몰. 스마트 안전모, 안전화, 소방방재 및 현장안전용품 맞춤 솔루션 제공.">
+    <title>SafeGuard Pro | 프리미엄 산업안전용품 전문몰</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="mainHeader">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">SAFE</span>GUARD <span class="logo-sub">PRO</span>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#hero" class="nav-link active">홈</a>
+                <a href="#selector" class="nav-link">스마트 진단</a>
+                <a href="#catalog" class="nav-link">제품 소개</a>
+                <a href="#contact" class="nav-link">견적 문의</a>
+            </nav>
+            
+            <div class="header-actions">
+                <button class="cart-trigger-btn" id="cartTrigger" aria-label="장바구니 열기">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="메뉴 열기">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobileNav">
+        <button class="mobile-nav-close" id="mobileClose"><i data-lucide="x"></i></button>
+        <nav class="mobile-nav-menu">
+            <a href="#hero" class="mobile-nav-link">홈</a>
+            <a href="#selector" class="mobile-nav-link">스마트 진단</a>
+            <a href="#catalog" class="mobile-nav-link">제품 소개</a>
+            <a href="#contact" class="mobile-nav-link">견적 문의</a>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-overlay"></div>
+            <div class="hero-content-container">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> INDUSTRIAL SAFETY SOLUTIONS
+                </div>
+                <h1 class="hero-title">안전을 넘어,<br><span class="text-gradient">신뢰를 설계합니다.</span></h1>
+                <p class="hero-subtitle">SafeGuard Pro는 현장의 안전을 최우선으로 생각하며, 최신 인공지능 추천 및 고품질 원부자재로 생산된 세계적 기준의 프리미엄 안전 장비를 공급합니다.</p>
+                <div class="hero-cta-group">
+                    <a href="#selector" class="btn btn-primary btn-glow">
+                        <i data-lucide="activity"></i> 스마트 안전 자가진단
+                    </a>
+                    <a href="#catalog" class="btn btn-secondary">
+                        제품군 둘러보기 <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">99.8%</span>
+                    <span class="stat-label">고객 만족도</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">정부 인증 보유</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number">15,000+</span>
+                    <span class="stat-label">파트너 기업</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Value Features Section -->
+        <section class="features-section">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Core Values</span>
+                <h2 class="section-title">왜 SafeGuard Pro인가?</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="shield-check"></i>
+                    </div>
+                    <h3>글로벌 안전 규격 인증</h3>
+                    <p>KCs(한국산업안전공단), CE(유럽연합), ANSI(미국국립표준협회) 등 공인된 기관의 인증을 필한 최상위 품질 등급만을 보증합니다.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3>실시간 신속 물류망</h3>
+                    <p>전국 주요 거점 스마트 물류 센터와의 실시간 연동으로, 긴급 수요 및 대량 주문 발생 시 최단 기간 배송 체계를 구현합니다.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper">
+                        <i data-lucide="edit-3"></i>
+                    </div>
+                    <h3>기업 맞춤형 커스텀</h3>
+                    <p>안전모, 반사 조끼 등 주요 제품에 기업 로고 인쇄, 안전 수칙 부착 등 커스텀 브랜딩 가공 서비스를 직접 원스톱 지원합니다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart PPE Quiz Selector Section -->
+        <section id="selector" class="selector-section">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">Smart Recommendation</span>
+                <h2 class="section-title">산업군 맞춤형 스마트 안전 진단</h2>
+                <p class="section-desc">근무하시는 작업 현장 환경을 선택해 보세요. SafeGuard Pro의 안전 진단 데이터베이스가 필수 탑재해야 할 정격 안전 장비를 맞춤 제안해 드립니다.</p>
+            </div>
+
+            <div class="selector-container">
+                <!-- Industry Cards -->
+                <div class="industry-grid">
+                    <div class="industry-card active" data-industry="construction">
+                        <div class="industry-icon"><i data-lucide="hard-hat"></i></div>
+                        <div class="industry-info">
+                            <h3>건설 및 토목 현장</h3>
+                            <p>낙하물, 추락, 고소 작업 등 고위험 노출 환경</p>
+                        </div>
+                    </div>
+                    
+                    <div class="industry-card" data-industry="chemical">
+                        <div class="industry-icon"><i data-lucide="flask-conical"></i></div>
+                        <div class="industry-info">
+                            <h3>화학 및 바이오 실험실</h3>
+                            <p>유해 화학 물질, 가스 흡입, 가열 위험 노출 환경</p>
+                        </div>
+                    </div>
+
+                    <div class="industry-card" data-industry="logistics">
+                        <div class="industry-icon"><i data-lucide="truck"></i></div>
+                        <div class="industry-info">
+                            <h3>제조 및 물류 가공</h3>
+                            <p>중장비 이동, 적재물 추락, 협착 및 절단 위험 노출 환경</p>
+                        </div>
+                    </div>
+
+                    <div class="industry-card" data-industry="firefighting">
+                        <div class="industry-icon"><i data-lucide="flame"></i></div>
+                        <div class="industry-info">
+                            <h3>소방 및 재난 안전</h3>
+                            <p>화재, 고온 열기, 가스 연기 및 비상 탈출 상황</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recommendation Results Display -->
+                <div class="recommendation-results">
+                    <div class="results-header">
+                        <div class="results-title-group">
+                            <span class="results-badge" id="industryBadge">건설 및 토목 현장</span>
+                            <h3>추천 안전 장비 가이드</h3>
+                        </div>
+                        <button class="btn btn-small btn-primary" id="addAllRecommended">
+                            <i data-lucide="plus-circle"></i> 추천 세트 전체 담기
+                        </button>
+                    </div>
+                    
+                    <div class="results-grid" id="recommendedProductsGrid">
+                        <!-- Loaded Dynamically via JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Catalog Section -->
+        <section id="catalog" class="catalog-section">
+            <div class="section-title-wrapper">
+                <span class="section-subtitle">SafeGuard Catalog</span>
+                <h2 class="section-title">최상급 프로페셔널 라인업</h2>
+                <p class="section-desc">품목별 안전 검사를 모두 완료한 오리지널 안전 장비입니다. 검색과 필터를 통해 빠르게 원하는 제품을 찾으실 수 있습니다.</p>
+            </div>
+
+            <div class="catalog-controls">
+                <div class="filter-tabs" id="catalogFilters">
+                    <button class="tab-btn active" data-category="all">전체 상품</button>
+                    <button class="tab-btn" data-category="ppe">개인 보호구</button>
+                    <button class="tab-btn" data-category="fire">소방 방재</button>
+                    <button class="tab-btn" data-category="site">현장 안전용품</button>
+                </div>
+
+                <div class="search-sort-group">
+                    <div class="search-box">
+                        <i data-lucide="search" class="search-icon"></i>
+                        <input type="text" id="searchInput" placeholder="제품명 또는 스펙 검색..." aria-label="제품 검색">
+                    </div>
+                    <div class="sort-box">
+                        <i data-lucide="sliders-horizontal" class="sort-icon"></i>
+                        <select id="sortSelect" aria-label="제품 정렬">
+                            <option value="popular">인기순</option>
+                            <option value="price-asc">가격 낮은순</option>
+                            <option value="price-desc">가격 높은순</option>
+                            <option value="rating">평점 높은순</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Dynamically populated via JS -->
+            </div>
+            
+            <div class="no-results-msg" id="noResultsMsg">
+                <i data-lucide="alert-circle"></i>
+                <p>검색 조건에 맞는 안전 용품이 없습니다. 다른 키워드로 검색해 보세요.</p>
+            </div>
+        </section>
+
+        <!-- Corporate Contact & Quote Request Form -->
+        <section id="contact" class="contact-section">
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <span class="badge-accent">Enterprise Support</span>
+                    <h2>안전 컨설팅 및<br>단체 대량 구매 견적</h2>
+                    <p>SafeGuard Pro는 기업 파트너십을 환영합니다. 대규모 건설 현장, 공장 신축, 정기 대량 납품 계약 시 최대 추가 할인율을 적용하여 전문 견적서를 발행해 드립니다.</p>
+                    
+                    <div class="contact-detail-list">
+                        <div class="contact-detail-item">
+                            <div class="icon-box"><i data-lucide="phone"></i></div>
+                            <div>
+                                <span class="detail-label">고객 센터 및 구매 문의</span>
+                                <span class="detail-value">1588-4900 (내선 1번)</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-box"><i data-lucide="mail"></i></div>
+                            <div>
+                                <span class="detail-label">공식 이메일 접수</span>
+                                <span class="detail-value">b2b@safeguardpro.co.kr</span>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-box"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <span class="detail-label">본사 위치</span>
+                                <span class="detail-value">서울특별시 마포구 월드컵북로 402, 안전빌딩 5층</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel">
+                    <h3>실시간 다이렉트 문의</h3>
+                    <p class="form-desc">요청 사항을 적어주시면 담당 세일즈 엔지니어가 1시간 이내에 직접 연락을 드립니다.</p>
+                    
+                    <form id="directInquiryForm" class="inquiry-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="clientName">담당자 이름 *</label>
+                                <input type="text" id="clientName" required placeholder="홍길동">
+                            </div>
+                            <div class="form-group">
+                                <label for="companyName">회사/현장명 *</label>
+                                <input type="text" id="companyName" required placeholder="(주)세이프건설">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="clientContact">연락처 *</label>
+                                <input type="tel" id="clientContact" required placeholder="010-1234-5678">
+                            </div>
+                            <div class="form-group">
+                                <label for="clientEmail">이메일 주소 *</label>
+                                <input type="email" id="clientEmail" required placeholder="partner@company.com">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiryType">문의 내용 분류</label>
+                            <select id="inquiryType">
+                                <option value="bulk">단체/대량 구매 견적</option>
+                                <option value="custom">로고/인쇄 가공 서비스</option>
+                                <option value="consulting">종합 안전 자가진단 요청</option>
+                                <option value="other">기타 상품 문의</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">요청 및 특이사항</label>
+                            <textarea id="message" rows="4" placeholder="대량 주문 예정인 품목과 수량 또는 희망 배송 일정 등을 자유롭게 입력하세요."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i data-lucide="send"></i> 문의 신청 및 견적 받기
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shopping Cart & Quote Sidebar Drawer -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>선택한 장바구니 리스트 (<span id="cartDrawerCount">0</span>)</h3>
+            <button class="cart-drawer-close" id="cartClose" aria-label="장바구니 닫기">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+
+        <div class="cart-drawer-body">
+            <!-- Dynamic Cart Items list -->
+            <div class="cart-items-list" id="cartItemsList">
+                <!-- JS populated -->
+            </div>
+            
+            <div class="cart-empty-state" id="cartEmptyState">
+                <div class="empty-icon"><i data-lucide="shopping-bag"></i></div>
+                <p>장바구니가 비어 있습니다.<br>안전 용품을 추가해 보세요.</p>
+                <a href="#catalog" class="btn btn-secondary btn-small" id="browseFromCart">상품 보러가기</a>
+            </div>
+        </div>
+
+        <div class="cart-drawer-footer" id="cartDrawerFooter">
+            <div class="price-summary-row">
+                <span>총 선택 품목 수</span>
+                <span id="summaryTotalItems">0개</span>
+            </div>
+            <div class="price-summary-row total-price-row">
+                <span>예상 견적 합계</span>
+                <span class="total-price" id="summaryTotalPrice">0원</span>
+            </div>
+            
+            <div class="cart-quote-form-section">
+                <h4>선택 상품 견적 즉시 요청</h4>
+                <form id="cartQuoteForm">
+                    <div class="form-group compact">
+                        <input type="text" id="cartCompanyName" required placeholder="회사/현장명 (예: 세이프산업)">
+                    </div>
+                    <div class="form-group compact">
+                        <input type="tel" id="cartContact" required placeholder="연락처 (예: 010-1234-5678)">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <i data-lucide="file-text"></i> 위 리스트로 견적 신청하기
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Detail Quick View Modal -->
+    <div class="modal-overlay" id="quickViewOverlay"></div>
+    <div class="modal" id="quickViewModal">
+        <button class="modal-close" id="quickViewClose" aria-label="모달 닫기"><i data-lucide="x"></i></button>
+        <div class="modal-grid" id="quickViewContent">
+            <!-- Generated via JS -->
+        </div>
+    </div>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand-column">
+                <a href="#" class="footer-logo">
+                    <span class="logo-accent">SAFE</span>GUARD <span class="logo-sub">PRO</span>
+                </a>
+                <p class="footer-desc">SafeGuard Pro는 산업 안전 기준의 글로벌 리더로서 우수한 내구성과 최고의 편안함을 갖춘 안전용품을 공급합니다. 현장의 생명과 안전을 책임지겠습니다.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="블로그"><i data-lucide="chrome"></i></a>
+                    <a href="#" aria-label="유튜브"><i data-lucide="youtube"></i></a>
+                    <a href="#" aria-label="인스타그램"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-column">
+                <h4>바로가기</h4>
+                <ul>
+                    <li><a href="#hero">홈</a></li>
+                    <li><a href="#selector">스마트 안전진단</a></li>
+                    <li><a href="#catalog">제품 카탈로그</a></li>
+                    <li><a href="#contact">단체 견적 문의</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>주요 카테고리</h4>
+                <ul>
+                    <li><a href="#catalog" data-filter="ppe">개인 보호장구 (PPE)</a></li>
+                    <li><a href="#catalog" data-filter="fire">소방 방재용품</a></li>
+                    <li><a href="#catalog" data-filter="site">현장 건설자재</a></li>
+                    <li><a href="#catalog" data-filter="all">전체 인기 상품</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-info-column">
+                <h4>법적 고지 및 정보</h4>
+                <p>상호명: (주)세이프가드프로 | 대표: 안세이프</p>
+                <p>사업자등록번호: 120-00-00000</p>
+                <p>통신판매업신고번호: 제 2026-서울마포-0101호</p>
+                <p>주소: 서울특별시 마포구 월드컵북로 402, 안전빌딩 5층</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 SafeGuard Pro Co., Ltd. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">이용약관</a>
+                    <span class="footer-dot"></span>
+                    <a href="#">개인정보처리방침</a>
+                    <span class="footer-dot"></span>
+                    <a href="#">이메일무단수집거부</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- App Script -->
+    <script src="index.js"></script>
+</body>
+</html>
